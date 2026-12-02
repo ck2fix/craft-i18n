@@ -61,7 +61,7 @@
 	AaBbYyZz	AaBbYyZz
 	About WordCraft	Quant a WordCraft
 	Above Chart	Damunt del gràfic
-	Above the item	Damunt de l'element
+	Above the item	Sobre l'element
 	Above/below	A sobre/a sota
 	Absolute value cases	Casos del valor absolut
 	Accent	Èmfasi
@@ -199,9 +199,9 @@ numerals	Arabic	Aràbics
 	Arrange\nAll	Organitza-ho\ntot
 	Article I.	Article I.
 	Artistic Effects	Efectes artístics
-	As Recommended	Com es recomana
+	As Recommended	Tal com es recomana
 	As you type	Mentre escrius
-	ASAP	Al més aviat possible
+	ASAP	Com més aviat millor
 	Asian text font:	Tipus de lletra per a text asiàtic:
 	Asian Typography	Tipografia asiàtica
 	Assistant	Assistent
@@ -228,7 +228,7 @@ numerals	Arabic	Aràbics
 	AutoFormat As You Type	Format automàtic mentre escrius
 	Automatic ({language})	Automàtic ({language})
 	Automatic ({region})	Automàtic ({region})
-	Automatic bulleted lists	Llistes de pics automàtiques
+	Automatic bulleted lists	Llistes amb pics automàtiques
 	Automatic follows your system's language. Menus and commands change; your documents don't.	L'opció automàtica segueix l'idioma del sistema. Els menús i les ordres canvien; els documents no.
 	Automatic numbered lists	Llistes numerades automàtiques
 	Automatic Table 1 (3 levels)	Taula automàtica 1 (3 nivells)
@@ -329,7 +329,7 @@ numerals	Arabic	Aràbics
 	Built-in style	Estil integrat
 	Built-in styles can't be deleted.	Els estils integrats no es poden suprimir.
 	Bulgarian	Búlgar
-	Bullet Library	Biblioteca de pics
+	Bullet Library	Biblioteca Bullet
 	Bullets	Pics
 	By author	Per autor
 	Cabo Verde	Cap Verd
@@ -411,7 +411,7 @@ numerals	Arabic	Aràbics
 	Characters per line:	Caràcters per línia:
 	Chart	Gràfic
 	Chart Design	Disseny del gràfic
-	Chart Layouts	Disposicions del gràfic
+	Chart Layouts	Dissenys de gràfics
 	Chart Title	Títol del gràfic
 	charts and diagrams can't be moved or resized yet	els gràfics i els diagrames encara no es poden moure ni canviar de mida
 	Check	Marca
@@ -723,8 +723,8 @@ numerals	Context	Segons el context
 	Don't read Zotero, Mendeley or EndNote citations and bibliographies	No llegeixis les citacions ni les bibliografies de Zotero, Mendeley o EndNote
 	Don't show me this tip again	No em tornis a mostrar aquest consell
 	Dot dash	Punt i ratlla
-	Dot-dash	Punt-ratlla
-	Dot-dot-dash	Punt-punt-ratlla
+	Dot-dash	Punt i guió
+	Dot-dot-dash	Punt punt i guió
 	Double	Doble
 	Double Bar	Barra doble
 	Double Closing Quote	Cometa doble de tancament
@@ -761,7 +761,7 @@ numerals	Context	Segons el context
 	Drawing\nCanvas	Llenç\nde dibuix
 	Drop Cap	Caplletra
 	Drop cap	Caplletra
-	Drop Cap Options…	Opcions de caplletra…
+	Drop Cap Options…	Opcions de la lletra capital…
 	drop caps can't go in a table	les caplletres no poden anar dins d'una taula
 	Drop-Down List Content Control	Control de contingut de llista desplegable
 	Dropped	Inserida
@@ -783,7 +783,7 @@ numerals	Context	Segons el context
 	Edit Recipient List	Edita la llista de destinataris
 	Edit Source	Edita la font
 	Edit\nData	Edita\nles dades
-	Edit\nRecipient List	Edita la llista\nde destinataris
+	Edit\nRecipient List	Edita\nla llista de destinataris
 	Edited	Editat
 	Editing endnote	S'està editant la nota final
 	Editing footnote	S'està editant la nota al peu
@@ -1022,7 +1022,7 @@ numerals	Context	Segons el context
 	Grouping Character Below	Caràcter d'agrupament a sota
 	Grow Font 1 Point	Augmenta la lletra 1 punt
 	Guatemala	Guatemala
-	H:	Al:
+	H:	H:
 	Hanging Indent	Sagnat francès
 	Harvard (Anglia)	Harvard (Anglia)
 	Hat	Circumflex
@@ -1113,7 +1113,7 @@ numerals	Hindi	Hindi
 	Include level number from:	Inclou el número de nivell de:
 	Include page numbers	Inclou els números de pàgina
 	Increase Indent	Augmenta el sagnat
-	Indent	Sagna
+	Indent	Sagnat
 	Indent from left:	Sagnat des de l'esquerra:
 	Indentation	Sagnat
 	Indented	Amb sagnat
@@ -2558,7 +2558,7 @@ preview	Title	Títol
 	Type Text	Escriu text
 	Type the categories down the side and a column of values per series.	Escriu les categories al lateral i una columna de valors per a cada sèrie.
 	Type the field's name and its switches, for example PAGE \\* roman.	Escriu el nom del camp i els seus modificadors, per exemple PAGE \\* roman.
-	Type the password to stop the protection.	Escriu la contrasenya per aturar la protecció.
+	Type the password to stop the protection.	Escriu la clau d'accés per aturar la protecció.
 	Type the recipients, or load them from a file.	Escriu els destinataris o carrega'ls d'un fitxer.
 	Typing replaces selected text	L'escriptura substitueix el text seleccionat
 	U.A.E.	EAU
